@@ -1,0 +1,1 @@
+<h1>Impostazioni portale</h1><form method="post"><label>Nome forum</label><input class="form-control" name="forum_name" value="<?= e($settings['forum_name'] ?? '') ?>"><label>Descrizione</label><textarea class="form-control" name="forum_description"><?= e($settings['forum_description'] ?? '') ?></textarea><button class="btn btn-primary mt-3">Salva</button></form>

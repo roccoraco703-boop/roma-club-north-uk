@@ -1,0 +1,1 @@
+<h1>Gestione utenti</h1><table class="table"><tr><th>User</th><th>Email</th><th>Ruolo</th></tr><?php foreach($users as $u): ?><tr><td><?= e($u['username']) ?></td><td><?= e($u['email']) ?></td><td><?= e($u['role']) ?></td></tr><?php endforeach; ?></table>

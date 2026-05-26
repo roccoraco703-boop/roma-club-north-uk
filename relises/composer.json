@@ -1,0 +1,16 @@
+{
+  "name": "codex/forum-cms",
+  "description": "Forum CMS professionale in PHP, Bootstrap, HTML e CSS.",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "ForumCMS\\": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "scripts": {
+    "test": "php tests/smoke.php"
+  }
+}

@@ -1,0 +1,2 @@
+<?php
+namespace ForumCMS\Setup; final class Checks { public static function all(): array { $storage=is_writable(dirname(__DIR__,2).'/storage'); $uploads=is_dir(dirname(__DIR__,2).'/public/uploads') && is_writable(dirname(__DIR__,2).'/public/uploads'); return [['PHP >=8', version_compare(PHP_VERSION,'8.0','>=' )],['PDO SQLite', extension_loaded('pdo_sqlite')],['Storage writable',$storage],['Uploads writable',$uploads]]; } }

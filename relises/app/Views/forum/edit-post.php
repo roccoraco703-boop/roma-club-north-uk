@@ -1,0 +1,1 @@
+<h2>Modifica post</h2><form method="post" action="/post/edit"><input type="hidden" name="id" value="<?= (int)$post['id'] ?>"><textarea class="form-control" name="body" rows="8"><?= e($post['body']) ?></textarea><button class="btn btn-primary mt-3">Salva</button></form>

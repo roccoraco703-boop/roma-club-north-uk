@@ -1,0 +1,1 @@
+<h2>Ricerca</h2><form><input name="q" value="<?=htmlspecialchars($q)?>"><button>Cerca</button></form><?php foreach($results as $r): ?><div><a href="/topic?id=<?=$r['id']?>"><?=htmlspecialchars($r['title'])?></a> <small><?=htmlspecialchars($r['category_title'])?></small></div><?php endforeach; ?>

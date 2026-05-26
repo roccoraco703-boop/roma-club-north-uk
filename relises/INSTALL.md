@@ -1,0 +1,1 @@
+Apri /setup e segui i passaggi.

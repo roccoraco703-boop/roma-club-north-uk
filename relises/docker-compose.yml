@@ -1,0 +1,14 @@
+services:
+  forum:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - ./:/var/www/html
+      - forum_data:/var/www/html/storage
+    environment:
+      APP_ENV: local
+      APP_NAME: "Forum CMS"
+
+volumes:
+  forum_data:
